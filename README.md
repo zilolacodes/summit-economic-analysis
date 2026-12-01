@@ -2,7 +2,7 @@
 
 **Reach the peak of understanding.**
 
-Summit is a premium offline learning platform for people who believe education should be as beautiful as it is meaningful. Inspired by mountain landscapes and East Asian watercolour art, it turns studying into a calm, step-by-step climb towards mastery.
+Summit is a premium  learning platform for people who believe education should be as beautiful as it is meaningful. Inspired by mountain landscapes and East Asian watercolour art, it turns studying into a calm, step-by-step climb towards mastery.
 
 Today Summit teaches **Economic Analysis (Экономический анализ)**: the full 15-topic syllabus, with *Cash Flow Analysis* pinned as the current assignment.
 
